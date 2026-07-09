@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-cyan: #00F5FF;
+  --color-brand-red: #FF3131;
+  --color-bg-dark: #0A0A0B;
+  --color-bg-card: #161B22;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-dark);
+    color: #E0E0E0;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Tactical Glassmorphic classes */
+.tactical-glass {
+  background-color: rgba(22, 27, 34, 0.4);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tactical-grid-bg {
+  background-image: linear-gradient(rgba(0, 245, 255, 0.03) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(0, 245, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* Custom Web Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(10, 10, 11, 0.5);
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 255, 0.2);
+  border-radius: 99px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 255, 0.4);
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(0, 245, 255, 0.25);
+  color: #FFFFFF;
+}
+
+/* Blur overlay for locked content */
+.select-none-blur {
+  filter: blur(8px);
+  transition: filter 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}

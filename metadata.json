@@ -1,0 +1,12 @@
+{
+  "name": "Zentinela 360",
+  "description": "Progressive Web App táctica de seguridad: alerta sísmica en tiempo real, clima, bio-barómetro y red de malla BLE para emergencias.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
